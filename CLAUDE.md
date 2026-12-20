@@ -1,7 +1,8 @@
 # Outlook MCP server
 
 Python 3.11+ MCP server (MCP SDK v2 `MCPServer`, httpx, MSAL, pydantic-settings) exposing Microsoft
-Graph mail, calendar and contacts as 38 tools (19 read-only) plus 3 prompts. Default branch: `main`.
+Graph mail, calendar and contacts as 38 tools (19 read-only) plus 3 prompts.
+Default branch: `outlook_mcp-main`.
 
 ## Commands
 - Setup: `python3.12 -m venv .venv && .venv/bin/pip install -e ".[dev]" -c requirements-lock.txt`

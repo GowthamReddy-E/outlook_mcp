@@ -1,6 +1,6 @@
 # Contributing
 
-1. Fork and branch from `main`.
+1. Fork and branch from `outlook_mcp-main`.
 2. `python3.12 -m venv .venv && .venv/bin/pip install -e ".[dev]" -c requirements-lock.txt`
 3. Make your change with a test (`tests/`, Graph mocked with `respx`); see the rules in
    [CLAUDE.md](CLAUDE.md) (decorators by effect, scopes, recipient guard, README table).

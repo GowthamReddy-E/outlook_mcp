@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [outlook_mcp-main]
   pull_request:
 
 permissions:
