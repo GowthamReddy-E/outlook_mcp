@@ -1,7 +1,8 @@
 # Review instructions: Outlook MCP server
 
 Python 3.11+ MCP server (official MCP SDK v2, `MCPServer`) that exposes Microsoft Graph mail,
-calendar and contacts as tools. Code: `src/outlook_mcp/`. Tests: `tests/`. Default branch: `main`.
+calendar and contacts as tools. Code: `src/outlook_mcp/`. Tests: `tests/`.
+Default branch: `outlook_mcp-main`.
 
 ## Block the PR (comment as must-fix) if you see
 - **Secrets**: real client IDs paired with secrets, client secrets, access/refresh tokens, token
