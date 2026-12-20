@@ -1,4 +1,5 @@
 import json
+import sys
 
 import pytest
 from pydantic import ValidationError
@@ -80,4 +81,5 @@ def test_audit_redacts_and_hashes_long_bodies(tmp_path):
                outcome="ok", duration_ms=1)
     entry = json.loads((tmp_path / "a.jsonl").read_text())
     assert entry["args"]["token"] == "***" and entry["args"]["body"].startswith("<600 chars")
-    assert (tmp_path / "a.jsonl").stat().st_mode & 0o777 == 0o600
+    if sys.platform != "win32":  # Windows has no POSIX file modes
+        assert (tmp_path / "a.jsonl").stat().st_mode & 0o777 == 0o600
